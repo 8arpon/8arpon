@@ -73,7 +73,7 @@ mindset: "Curious student, continuous learner, exploring real-world tech & AI wo
 
 ### 🚀 Featured Product — Orbnest Ecosystem
 
-> **Orbnest** ([orbnest.bond](https://orbnest.bond/)) is a cloud storage and web-tools ecosystem by Arpon Sarker — featuring **Orbnest Drive** (multi-cloud pooling with a built-in AES-256 Vault) and **Orbnest Links**. *(Proprietary / closed-source web products — live links below.)*
+> **Orbnest** ([orbnest.bond](https://orbnest.bond/)) is a cloud storage and web-tools ecosystem by Arpon Sarker — featuring **Orbnest Drive** (multi-cloud pooling with a built-in AES-256 Vault) and **Orbnest Links**. *(Proprietary / closed-source — see [showcase & changelog](https://github.com/8arpon/orbnest).)*
 
 - 🌐 **[Orbnest Hub](https://orbnest.bond/):** Unified home for cloud storage, privacy-first web utilities, and upcoming tools.
 - ☁️ **[Orbnest Drive](https://drive.orbnest.bond/):** Multi-cloud storage pooling with smart free-space routing, media streaming, sharing, a companion Android app, and a built-in AES-256-GCM Private Vault.
