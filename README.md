@@ -9,6 +9,7 @@
 <br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-arponsarker.bond-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://arponsarker.bond/)
+[![Orbnest](https://img.shields.io/badge/Orbnest-orbnest.bond-E59436?style=for-the-badge&logo=icloud&logoColor=white)](https://orbnest.bond/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Arpon_Sarker-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arpon-sarker)
 [![Email](https://img.shields.io/badge/Email-contact@arponsarker.bond-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@arponsarker.bond)
 [![Twitter/X](https://img.shields.io/badge/X-@8arpon-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/8arpon)
@@ -67,6 +68,16 @@ mindset: "Curious student, continuous learner, exploring real-world tech & AI wo
 <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
 
 </p>
+
+---
+
+### 🚀 Featured Product — Orbnest Ecosystem
+
+> **Orbnest** ([orbnest.bond](https://orbnest.bond/)) is a cloud storage and student web-tools ecosystem by Arpon Sarker — featuring **Orbnest Drive** (multi-cloud pooling with a built-in AES-256 Vault) and **Orbnest Links**. *(Proprietary / closed-source web products — live links below.)*
+
+- 🌐 **[Orbnest Hub](https://orbnest.bond/):** Unified home for cloud storage, privacy-first web utilities, and upcoming student tools.
+- ☁️ **[Orbnest Drive](https://drive.orbnest.bond/):** Multi-cloud storage pooling with smart free-space routing, media streaming, sharing, a companion Android app, and a built-in AES-256-GCM Private Vault.
+- 🔗 **[Orbnest Links](https://orbnest.bond/links):** Free short links (`orbnest.bond/s-…`) with custom aliases, optional expiry timers, and password protection — zero sign-up required.
 
 ---
 
